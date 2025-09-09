@@ -1,0 +1,696 @@
+@media screen and (max-width:1400px) {
+    .banner-info h1 {
+        font-size: 50px;
+    }
+
+    .section-heading {
+        font-size: 50px;
+    }
+
+    .trending-cards {
+        height: 430px;
+    }
+}
+
+
+@media screen and (max-width:1200px) {
+    .banner-info h1 {
+        font-size: 45px;
+    }
+
+    .section-heading {
+        font-size: 45px;
+    }
+
+    .trending-cards {
+        height: 460px;
+    }
+    .cards-title {
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .store-cards {
+        min-height: 580px;
+    }
+}
+
+
+@media screen and (max-width:991px) {
+    .navigation-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 100%;
+        padding: 50px;
+        background-color: black;
+        transform: translateX(-100%);
+        transition: all 0.3s linear;
+        z-index: 100;
+        color: #fff;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .menuToggle .navigation-menu {
+        transform: translateX(0);
+        justify-content: flex-start;
+    }
+
+    .navigation-menu ul {
+        flex-direction: column;
+
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .close-icon {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        display: block;
+        text-align: end;
+        z-index: 55;
+        font-size: 21px;
+        height: 20px;
+        width: 20px;
+    }
+
+    .banner-info h1 {
+        font-size: 37px;
+    }
+
+    .banner-info h3 {
+        font-size: 26px;
+    }
+
+    .home-banner-image {
+        height: 330px;
+    }
+
+    .hero-section {
+        background-position: top 70px right 10px;
+    }
+
+    .after-hero-text p {
+        font-size: 18px;
+    }
+
+    .marquee h2 {
+        font-size: 45px;
+    }
+
+    .marquee {
+        height: 70px;
+    }
+
+    .section-heading {
+        font-size: 40px;
+    }
+
+    .trending-card-bg {
+        height: 230px;
+    }
+
+    .trend-number {
+        height: 30px;
+        width: 30px;
+        top: 15px;
+        left: 5px;
+    }
+
+    .email-signup-input {
+        width: 50%;
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    .butn {
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    .featured-cards-info h3 {
+        font-size: 24px;
+    }
+    .footer-logo a {
+        width: 210px;
+    }
+    .banner-text h3 {
+        font-size: 25px;
+        max-width: 400px;
+    }
+    .pages-banner {
+        height: 450px;
+    }
+    .banner-text {
+        margin-top: 70px;
+    }
+    .cards-title {
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .store-cards {
+        min-height: 485px;
+        padding: 10px;
+    }
+    .store-page-img-wrap {
+        padding: 10px 0;
+    }
+    .store-page-img-wrap {
+        height: 250px;
+    }
+    .header-pages-cards-content p {
+        font-size: 15px;
+    }
+    .py-10 {
+        padding: 60px 0;
+    }
+    .blog-cards-content h3 {
+        font-size: 20px;
+    }
+    .blog-pages-cards {
+        min-height: 605px;
+    }
+}
+
+
+
+
+@media screen and (max-width:767px) {
+    .brand-logo a ,.footer-logo a {
+        width: 260px;
+    }
+
+    .banner-info h1 {
+        font-size: 40px;
+    }
+
+    .navigation-bar {
+        padding: 15px 0;
+    }
+
+    .banner-wrap .row {
+        flex-direction: column-reverse;
+    }
+
+    .banner-info {
+        text-align: center;
+    }
+
+    .banner-wrap {
+        padding: 40px 0 0 0;
+    }
+
+    .home-banner-image {
+        height: 400px;
+        margin-top: 90px;
+    }
+
+    .hero-section {
+        background-position: top -100px right 10px;
+    }
+
+    .banner-info h3 {
+        font-size: 30px;
+        margin: 0 auto;
+    }
+
+    .hero-section {
+        padding-bottom: 50px;
+    }
+
+    .after-hero-text p {
+        font-size: 17px;
+    }
+
+    .marquee h2 {
+        font-size: 40px;
+    }
+
+    .marquee {
+        height: 60px;
+    }
+
+    .section-heading {
+        font-size: 35px;
+    }
+
+    .trending-cards {
+        height: 370px;
+        margin-bottom: 35px;
+    }
+
+    .trending-card-title {
+        text-align: center;
+        font-size: 17px;
+    }
+
+    .email-signup-wrapper h3 {
+        font-size: 25px;
+        max-width: 550px;
+    }
+
+    .email-signup-input {
+        width: 50%;
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    .butn {
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+
+    .featured-cards-info h3 {
+        font-size: 23px;
+    }
+
+    .our-features-card {
+        margin-bottom: 30px;
+    }
+
+    .feature-icon {
+        height: 50px;
+        width: 50px;
+        margin-bottom: 20px;
+    }
+    .our-features-card:last-child {
+        min-height: 210px;
+    }
+    .our-features-wrap .row .col-md-4:last-child .our-features-card {
+        margin-bottom: 0;
+    }
+    .home-blog-cards {
+        margin-bottom: 30px;
+    }
+    .accordion-button {
+        font-size: 18px !important;
+    }
+    .footer-logo {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-navigation, .footer-social {
+        width: 50%;
+    }
+    .navigation-menu ul li a {
+        font-size: 18px;
+    }
+    .banner-text h1 {
+        font-size: 45px;
+    }
+    .banner-text h3 {
+        font-size: 23px;
+        max-width: 370px;
+    }
+    .pages-banner {
+        height: 400px;
+    }
+    .store-page-img-wrap {
+        height: 310px;
+    }
+    .cards-title {
+        font-size: 17px;
+    }
+    .store-cards {
+        min-height: 480px;
+    }
+    .store-cards-details p {
+        font-size: 17px;
+    }
+    .header-pages-cards {
+        padding: 20px 5px;
+    }
+    .header-pages-cards h3 {
+        font-size: 24px;
+    }
+    .header-pages-cards-image {
+        height: 270px;
+        margin-bottom: 25px;
+    }
+    .blog-cards-image {
+        height: 250px;
+    }
+    .blog-pages-cards {
+        padding: 15px;
+        min-height: 0;
+    }
+    .footer-pages-content-grp h3 {
+        font-size: 22px;
+    }
+    .footer-social {
+        padding: 0;
+    }
+    .buy-now-btn {
+        padding: 11px 10px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .brand-logo a ,.footer-logo a{
+        width: 240px;
+    }
+
+    .banner-info h1 {
+        font-size: 35px;
+    }
+
+    .home-banner-image {
+        height: 340px;
+        margin-top: 90px;
+    }
+
+    .hero-section {
+        background-image: none;
+    }
+
+    .banner-info h3 {
+        font-size: 24px;
+        max-width: 340px;
+    }
+
+    .after-hero-text p {
+        font-size: 16px;
+    }
+
+    .py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    .marquee h2 {
+        font-size: 35px;
+    }
+
+    .marquee {
+        height: 50px;
+    }
+
+    .pb-5 {
+        padding-bottom: 2rem !important;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .trending-cards {
+        height: 390px;
+    }
+
+    .trending-card-bg {
+        height: 270px;
+    }
+
+    .trending-card-title {
+        font-size: 18px;
+    }
+
+    .email-signup-wrapper h3 {
+        font-size: 24px;
+        max-width: 400px;
+    }
+
+    .butn {
+        padding: 11px 25px;
+        font-size: 15px;
+        border-radius: 25px;
+        margin-top: 12px;
+    }
+
+    .email-signup-input {
+        width: 80%;
+        font-size: 15px;
+        padding: 11px 25px;
+        border-radius: 25px;
+    }
+
+    .featured-cards-info h3 {
+        font-size: 22px;
+    }
+
+    .featured-cards-info p {
+        font-size: 15px;
+    }
+
+    .our-features-card {
+        min-height: 0;
+    }
+    .home-blog-cards {
+        height: 250px;
+    }
+    .accordion-button {
+        font-size: 17px !important;
+    }
+    .footer-section h3 {
+        font-size: 23px;
+    }
+    .footer .footer-section ul li a {
+        font-size: 15px;
+    }
+    .navigation-menu ul li a {
+        font-size: 17px;
+    }
+    .footer-copyright p {
+        font-size: 13px;
+    }
+    .banner-text h1 {
+        font-size: 40px;
+    }
+    .banner-text h3 {
+        font-size: 20px;
+        max-width: 330px;
+    }
+    .pages-banner {
+        height: 360px;
+    }
+    .after-banner-text p {
+        font-size: 16px;
+    }
+    .store-page-img-wrap {
+        height: 280px;
+    }
+    .store-cards {
+        padding: 15px;
+        min-height: 0;
+    }
+    .cards-title {
+        font-size: 16px;
+    }
+    .store-cards-details p {
+        font-size: 16px;
+    }
+    .header-pages-cards-image {
+        height: 250px;
+        margin-bottom: 25px;
+    }
+    .header-pages-cards h3 {
+        font-size: 22px;
+    }
+    .header-pages-cards-content p {
+        font-size: 16px;
+    }
+    .header-pages-cards p {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+    .blog-cards-image {
+        height: 230px;
+    }
+    .blog-cards-content h3 {
+        font-size: 20px;
+    }
+    .blog-cards-content p {
+        font-size: 15px;
+    }
+    .footer-pages-wrap {
+        padding: 30px 10px;
+    }
+    .footer-pages-content-grp p {
+        font-size: 16px;
+    }
+    .footer-pages-content-grp h3 {
+        font-size: 20px;
+    }
+    .footer-pages-content-grp {
+        padding: 10px;
+    }
+    .home-page-signup-form {
+        padding: 30px 10px;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .brand-logo a,.footer-logo a {
+        width: 200px;
+    }
+
+    .menu-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .banner-info h1 {
+        font-size: 27px;
+    }
+
+    .home-banner-image {
+        height: 220px;
+        margin-top: 80px;
+    }
+
+    .banner-info h3 {
+        font-size: 16px;
+    }
+
+    .after-hero-text p {
+        font-size: 15px;
+    }
+
+    .marquee h2 {
+        font-size: 30px;
+    }
+
+    .marquee {
+        height: 40px;
+    }
+
+    .section-heading {
+        font-size: 25px;
+    }
+
+    .trending-cards {
+        height: 360px;
+    }
+
+    .trending-card-bg {
+        height: 250px;
+    }
+
+    .trend-number {
+        height: 30px;
+        width: 30px;
+        top: 10px;
+        left: 10px;
+    }
+
+    .trending-card-title {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .email-signup-wrapper h3 {
+        font-size: 20px;
+    }
+
+    .email-signup-input {
+        width: 90%;
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+
+    .butn {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+
+    .feature-icon {
+        height: 45px;
+        width: 45px;
+        margin-bottom: 20px;
+    }
+
+    .featured-cards-info h3 {
+        font-size: 21px;
+    }
+    .home-blog-cards {
+        height: 210px;
+    }
+    .accordion-button {
+        font-size: 16px !important;
+    }
+    .accordion-button::after {
+        width: 12px;
+        height: 12px;
+    }
+    .footer-section {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-section:last-child {
+        margin-bottom: 0px;
+    }
+    .footer-section h3 {
+        font-size: 21px;
+    }
+    .footer .footer-section ul li a {
+        font-size: 14px;
+    }
+    .navigation-menu ul li a {
+        font-size: 16px;
+    }
+    .footer-copyright p {
+        font-size: 12px;
+    }
+    .banner-text h1 {
+        font-size: 31px;
+        line-height: 1.4;
+    }
+    .banner-text h3 {
+        font-size: 18px;
+        max-width: 290px;
+    }
+    .pages-banner {
+        height: 320px;
+    }
+    .after-banner-text p {
+        font-size: 15px;
+    }
+    .store-page-img-wrap {
+        height: 250px;
+    }
+    .store-cards {
+        padding: 15px;
+        min-height: 0;
+    }
+    .cards-title {
+        font-size: 15px;
+    }
+    .store-cards-details p {
+        font-size: 15px;
+    }
+    .header-pages-cards-image {
+        height: 220px;
+    }
+    .header-pages-cards h3 {
+        font-size: 20px;
+    }
+    .header-pages-cards-content p {
+        font-size: 15px;
+    }
+
+    .header-pages-cards p {
+        font-size: 15px;
+    }
+    .blog-cards-image {
+        height: 200px;
+    }
+    .blog-cards-content h3 {
+        font-size: 18px;
+    }
+    .footer-pages-content-grp p {
+        font-size: 15px;
+    }
+    .footer-pages-content-grp h3 {
+        font-size: 18px;
+    }
+    .buy-now-btn {
+        padding: 10px 10px;
+    }
+
+}
